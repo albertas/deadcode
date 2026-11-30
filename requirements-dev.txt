@@ -6,13 +6,13 @@ ast-serialize==0.13.1
     # via mypy
 backports-tarfile==1.2.0 ; python_full_version < '3.12'
     # via jaraco-context
-backports-zstd==1.8.0 ; python_full_version < '3.14'
+backports-zstd==1.8.1 ; python_full_version < '3.14'
     # via hatch
 boolean-py==5.0
     # via license-expression
 cachecontrol==0.15.0
     # via pip-audit
-certifi==2026.10.23
+certifi==2026.11.20
     # via requests
 cffi==2.1.1 ; platform_python_implementation != 'PyPy' and sys_platform == 'linux'
     # via cryptography
@@ -20,7 +20,7 @@ cfgv==3.5.0
     # via pre-commit
 chardet==7.7.0
     # via diff-cover
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 click==8.5.1
     # via
@@ -34,7 +34,7 @@ coverage==7.17.2 ; python_full_version >= '3.11'
     # via pytest-cov
 cryptography==50.0.2 ; sys_platform == 'linux'
     # via secretstorage
-cyclonedx-python-lib==11.12.0
+cyclonedx-python-lib==11.13.0
     # via pip-audit
 defusedxml==0.7.1
     # via py-serializable
@@ -136,7 +136,7 @@ nodeenv==1.12.0
     # via pre-commit
 packageurl-python==0.17.6
     # via cyclonedx-python-lib
-packaging==26.3
+packaging==26.4
     # via
     #   hatch
     #   hatchling
@@ -204,13 +204,13 @@ pytest-cov==7.1.0
     # via deadcode (pyproject.toml)
 pytest-xdist==3.8.0
     # via deadcode (pyproject.toml)
-python-discovery==1.9.6
+python-discovery==1.9.7
     # via
     #   hatch
     #   virtualenv
 pywin32-ctypes==0.2.3 ; sys_platform == 'win32'
     # via keyring
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via pre-commit
 requests==2.34.2
     # via
@@ -240,7 +240,7 @@ tomli-w==1.2.0
     # via
     #   hatch
     #   pip-audit
-tomlkit==0.15.2
+tomlkit==0.15.3
     # via
     #   hatch
     #   hatchling
@@ -263,9 +263,9 @@ urllib3==2.8.0
     # via requests
 userpath==1.9.2
     # via hatch
-uv==0.13.9
+uv==0.13.10
     # via hatch
-virtualenv==21.15.9
+virtualenv==21.15.13
     # via
     #   hatch
     #   pre-commit
