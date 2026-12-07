@@ -32,7 +32,7 @@ coverage==7.16.2 ; python_full_version < '3.11'
     # via pytest-cov
 coverage==7.17.2 ; python_full_version >= '3.11'
     # via pytest-cov
-cryptography==50.0.2 ; sys_platform == 'linux'
+cryptography==51.0.1 ; sys_platform == 'linux'
     # via secretstorage
 cyclonedx-python-lib==11.13.0
     # via pip-audit
