@@ -34,7 +34,7 @@ coverage==7.17.2 ; python_full_version >= '3.11'
     # via pytest-cov
 cryptography==50.0.2 ; sys_platform == 'linux'
     # via secretstorage
-cyclonedx-python-lib==11.13.0
+cyclonedx-python-lib==11.14.0
     # via pip-audit
 defusedxml==0.7.1
     # via py-serializable
@@ -82,7 +82,7 @@ hyperlink==21.0.0
     # via hatch
 identify==2.6.20
     # via pre-commit
-idna==3.20
+idna==3.21
     # via
     #   anyio
     #   httpx2
@@ -204,7 +204,7 @@ pytest-cov==7.1.0
     # via deadcode (pyproject.toml)
 pytest-xdist==3.8.0
     # via deadcode (pyproject.toml)
-python-discovery==1.9.7
+python-discovery==1.9.9
     # via
     #   hatch
     #   virtualenv
@@ -263,9 +263,9 @@ urllib3==2.8.0
     # via requests
 userpath==1.9.2
     # via hatch
-uv==0.13.10
+uv==0.13.12
     # via hatch
-virtualenv==21.15.13
+virtualenv==21.15.14
     # via
     #   hatch
     #   pre-commit
