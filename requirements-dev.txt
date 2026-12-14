@@ -42,7 +42,7 @@ diff-cover==10.6.0 ; python_full_version < '3.11'
     # via deadcode (pyproject.toml)
 diff-cover==11.0.1 ; python_full_version >= '3.11'
     # via deadcode (pyproject.toml)
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
 distro==1.9.0 ; sys_platform == 'linux'
     # via hatch
@@ -82,7 +82,7 @@ hyperlink==21.0.0
     # via hatch
 identify==2.6.20
     # via pre-commit
-idna==3.21
+idna==3.22
     # via
     #   anyio
     #   httpx2
@@ -150,7 +150,7 @@ pathspec==1.1.1
     #   mypy
 pexpect==4.9.0
     # via hatch
-pip==26.3
+pip==26.3.1
     # via pip-api
 pip-api==0.0.35
     # via pip-audit
@@ -204,7 +204,7 @@ pytest-cov==7.1.0
     # via deadcode (pyproject.toml)
 pytest-xdist==3.8.0
     # via deadcode (pyproject.toml)
-python-discovery==1.9.9
+python-discovery==1.9.11
     # via
     #   hatch
     #   virtualenv
@@ -220,7 +220,7 @@ rich==15.0.0
     # via
     #   hatch
     #   pip-audit
-ruff==0.17.6
+ruff==0.17.7
     # via deadcode (pyproject.toml)
 secretstorage==3.5.0 ; sys_platform == 'linux'
     # via keyring
@@ -263,9 +263,9 @@ urllib3==2.8.0
     # via requests
 userpath==1.9.2
     # via hatch
-uv==0.13.12
+uv==0.13.14
     # via hatch
-virtualenv==21.15.14
+virtualenv==21.17.3
     # via
     #   hatch
     #   pre-commit
